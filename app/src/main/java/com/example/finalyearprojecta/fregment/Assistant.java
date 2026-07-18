@@ -17,13 +17,12 @@ import androidx.fragment.app.Fragment;
 import com.example.finalyearprojecta.R;
 
 public class Assistant extends Fragment {
-
     private WebView webView;
     private ProgressBar progressBar;
     private ImageButton back;
     private final String URL = "https://inquisitive-mochi-f41456.netlify.app/";
     public void AssistantFragment() {
-        // Required empty public constructor
+
     }
 
     @Override
@@ -35,7 +34,6 @@ public class Assistant extends Fragment {
 
         progressBar = view.findViewById(R.id.progressBar);
         webView = view.findViewById(R.id.webView);
-
         requireActivity().getWindow().setFlags(
                 WindowManager.LayoutParams.FLAG_SECURE,
                 WindowManager.LayoutParams.FLAG_SECURE
@@ -47,7 +45,6 @@ public class Assistant extends Fragment {
         settings.setLoadsImagesAutomatically(true);
         settings.setUseWideViewPort(true);
         settings.setLoadWithOverviewMode(true);
-
         webView.setWebViewClient(new WebViewClient());
 
         webView.setWebChromeClient(new WebChromeClient() {
@@ -63,9 +60,7 @@ public class Assistant extends Fragment {
         });
 
         webView.loadUrl(URL);
-
         handleBackPress();
-
         return view;
     }
 
