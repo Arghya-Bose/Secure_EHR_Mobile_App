@@ -325,7 +325,7 @@ Computer Science and Engineering Graduate
 Android Developer | Software Developer | AI/ML Enthusiast | Blockchain Developer
 
 ### 🔗 Connect With Me
-* GitHub: [ARGHYA BOSE](https://www.linkedin.com/in/arghya--bose/))
+* LinkedIn: [ARGHYA BOSE](https://www.linkedin.com/in/arghya--bose/))
 * GitHub: [Arghya-Bose](https://github.com/Arghya-Bose)
 * Repository: [SecureEHR Mobile App](https://github.com/Arghya-Bose/Secure_EHR_Mobile_App)
 
